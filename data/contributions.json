@@ -1,26 +1,26 @@
 {
   "username": "r1shabhsharma05",
-  "generated_at": "2026-12-06T15:48:31Z",
+  "generated_at": "2026-12-07T00:21:02Z",
   "range": {
     "start": "2025-12-07",
-    "end": "2026-12-06"
+    "end": "2026-12-07"
   },
-  "total_contributions": 2278,
-  "active_days": 144,
-  "avg_per_active_day": 15.8,
+  "total_contributions": 1913,
+  "active_days": 145,
+  "avg_per_active_day": 13.2,
   "current_streak": {
-    "length": 92,
+    "length": 93,
     "start": "2026-09-06",
-    "end": "2026-12-06"
+    "end": "2026-12-07"
   },
   "longest_streak": {
-    "length": 92,
+    "length": 93,
     "start": "2026-09-06",
-    "end": "2026-12-06"
+    "end": "2026-12-07"
   },
   "best_day": {
-    "date": "2026-11-12",
-    "count": 193
+    "date": "2026-11-30",
+    "count": 136
   },
   "monthly": [
     {
@@ -69,11 +69,11 @@
     },
     {
       "month": "2026-11",
-      "total": 1432
+      "total": 1057
     },
     {
       "month": "2026-12",
-      "total": 58
+      "total": 68
     }
   ],
   "days": [
@@ -1749,17 +1749,17 @@
     },
     {
       "date": "2026-11-06",
-      "count": 4,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2026-11-07",
-      "count": 27,
+      "count": 1,
       "level": 1
     },
     {
       "date": "2026-11-08",
-      "count": 97,
+      "count": 84,
       "level": 3
     },
     {
@@ -1769,22 +1769,22 @@
     },
     {
       "date": "2026-11-10",
-      "count": 59,
-      "level": 2
+      "count": 12,
+      "level": 1
     },
     {
       "date": "2026-11-11",
-      "count": 167,
-      "level": 4
+      "count": 94,
+      "level": 3
     },
     {
       "date": "2026-11-12",
-      "count": 193,
+      "count": 114,
       "level": 4
     },
     {
       "date": "2026-11-13",
-      "count": 135,
+      "count": 104,
       "level": 4
     },
     {
@@ -1804,32 +1804,32 @@
     },
     {
       "date": "2026-11-17",
-      "count": 26,
+      "count": 16,
       "level": 1
     },
     {
       "date": "2026-11-18",
-      "count": 70,
-      "level": 2
+      "count": 19,
+      "level": 1
     },
     {
       "date": "2026-11-19",
-      "count": 47,
+      "count": 44,
       "level": 2
     },
     {
       "date": "2026-11-20",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-11-21",
       "count": 7,
       "level": 1
     },
     {
+      "date": "2026-11-21",
+      "count": 6,
+      "level": 1
+    },
+    {
       "date": "2026-11-22",
-      "count": 13,
+      "count": 6,
       "level": 1
     },
     {
@@ -1839,12 +1839,12 @@
     },
     {
       "date": "2026-11-24",
-      "count": 11,
+      "count": 9,
       "level": 1
     },
     {
       "date": "2026-11-25",
-      "count": 11,
+      "count": 10,
       "level": 1
     },
     {
@@ -1854,7 +1854,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 59,
+      "count": 36,
       "level": 2
     },
     {
@@ -1869,7 +1869,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 141,
+      "count": 136,
       "level": 4
     },
     {
@@ -1879,7 +1879,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 8,
+      "count": 7,
       "level": 1
     },
     {
@@ -1894,12 +1894,17 @@
     },
     {
       "date": "2026-12-05",
-      "count": 16,
+      "count": 14,
       "level": 1
     },
     {
       "date": "2026-12-06",
-      "count": 7,
+      "count": 16,
+      "level": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 4,
       "level": 1
     }
   ]
