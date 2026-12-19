@@ -192,7 +192,7 @@ def hero():
   {text_lines(48, 338, ["I build full-stack products, contribute to open source,", "and make tech Reels about it."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
 </g>
 <g class="f" {d(0.8)}>
-  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">portfolio-hero-psi-lemon.vercel.app</text>
+  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">r1shabh.me</text>
   <text class="nu" x="350" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
 <g transform="translate(520 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
