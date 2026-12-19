@@ -15,3 +15,9 @@
 <p align="center">
 <a href="https://r1shabh.me">portfolio</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/rishabh-sharma-342575438/">linkedin</a> &nbsp;/&nbsp; <a href="https://www.instagram.com/cod.ehx">instagram</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/@UntoldHx">youtube</a>
 </p>
+
+## Open Source
+Merged contributions to external projects:
+- [Apache Superset #47653](https://github.com/apache/superset/pull/47653) — frontend lint/quality fix
+- [Jenkins batch-control-plugin #178](https://github.com/jenkinsci/batch-control-plugin/pull/178) — credentials race fix
+- [LocalKart #22](https://github.com/Aman-tech1011/LocalKart/pull/22) — test and cleanup fixes
