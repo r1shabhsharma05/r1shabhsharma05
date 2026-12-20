@@ -17,10 +17,7 @@
 </p>
 
 ## Open Source
-Merged contributions to external projects:
-- [Supabase #54722](https://github.com/supabase/supabase/pull/54722) — docs fix merged upstream
-- [Apache Superset #47652](https://github.com/apache/superset/pull/47652)
-- [Apache Superset #47817](https://github.com/apache/superset/pull/47817)
-- [Apache Superset #47653](https://github.com/apache/superset/pull/47653) — frontend lint/quality fix
-- [Jenkins batch-control-plugin #178](https://github.com/jenkinsci/batch-control-plugin/pull/178) — credentials race fix
-- [LocalKart #22](https://github.com/Rishabh-Singh-Codes/LocalKart/pull/22) — test and cleanup fixes
+- [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 13 merged PRs
+- [Jenkins batch-control-plugin](https://github.com/jenkinsci/batch-control-plugin/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 8 merged PRs
+- [LocalKart](https://github.com/Aman-tech1011/LocalKart/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 10 merged PRs
+- [Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR
