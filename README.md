@@ -22,4 +22,8 @@
 - [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 13 merged PRs
 - [Farmer Marketplace](https://github.com/Lord-Masc/Farmer-Market-Place/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 12 merged PRs
 - [Jenkins batch-control-plugin](https://github.com/jenkinsci/batch-control-plugin/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 6 merged PRs
+- [UltimateHealth](https://github.com/SB2318/UltimateHealth/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
+- [RailSync](https://github.com/Arpita2919/RailSync/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
+- [MergeShip](https://github.com/Coder-s-OG-s/MergeShip/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
 - [Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR
+- [Termux packages](https://github.com/termux/termux-packages/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR
