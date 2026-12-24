@@ -17,7 +17,7 @@
 </p>
 
 ## Open Source
-[96 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) in other people's repos:
+[98 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) in other people's repos:
 - [Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR · ⭐ 116,211 stars
 - [LocalKart](https://github.com/Aman-tech1011/LocalKart/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 38 merged PRs
 - [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 21 merged PRs
@@ -27,4 +27,5 @@
 - [RailSync](https://github.com/Arpita2919/RailSync/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
 - [MergeShip](https://github.com/Coder-s-OG-s/MergeShip/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 5 merged PRs
+- [sno-ai/agent-skills](https://github.com/sno-ai/agent-skills/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 2 merged PRs
 - [Termux packages](https://github.com/termux/termux-packages/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR
