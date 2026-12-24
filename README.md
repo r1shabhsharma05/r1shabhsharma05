@@ -17,14 +17,14 @@
 </p>
 
 ## Open Source
-[93 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) in other people's repos:
+[96 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) in other people's repos:
 - [Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR · ⭐ 116,211 stars
-- [LocalKart](https://github.com/Aman-tech1011/LocalKart/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 36 merged PRs
+- [LocalKart](https://github.com/Aman-tech1011/LocalKart/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 38 merged PRs
 - [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 21 merged PRs
 - [Farmer Marketplace](https://github.com/Lord-Masc/Farmer-Market-Place/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 12 merged PRs
 - [Jenkins batch-control-plugin](https://github.com/jenkinsci/batch-control-plugin/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 6 merged PRs
 - [UltimateHealth](https://github.com/SB2318/UltimateHealth/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
 - [RailSync](https://github.com/Arpita2919/RailSync/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
 - [MergeShip](https://github.com/Coder-s-OG-s/MergeShip/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
-- [PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 4 merged PRs
+- [PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 5 merged PRs
 - [Termux packages](https://github.com/termux/termux-packages/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR
