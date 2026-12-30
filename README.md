@@ -17,7 +17,7 @@
 </p>
 
 ## Open Source
-[201 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) and [39 open PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Aopen+-user%3Ar1shabhsharma05&type=pullrequests):
+[213 merged PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Amerged+-user%3Ar1shabhsharma05&type=pullrequests) and [29 open PRs](https://github.com/search?q=author%3Ar1shabhsharma05+is%3Apr+is%3Aopen+-user%3Ar1shabhsharma05&type=pullrequests):
 - [Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 1 merged PR · ⭐ 116,211 stars
 - [LocalKart](https://github.com/Aman-tech1011/LocalKart/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 38 merged PRs
 - [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3Ar1shabhsharma05+is%3Amerged) — 21 merged PRs
